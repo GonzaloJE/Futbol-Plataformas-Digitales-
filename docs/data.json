@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-04T20:19:32",
+  "generado": "2026-12-05T19:53:07",
   "partidos": [
     {
       "fuente": "Copa del Rey",
@@ -28401,7 +28401,7 @@
       "canales_abuelo": [
         "DGO"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Otros partidos",
@@ -28423,7 +28423,7 @@
       "canales_abuelo": [
         "Disney+ Premium"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Bayern Munich, Otros partidos",
@@ -28447,7 +28447,7 @@
         "Disney+ Premium",
         "ESPN Premium"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Otros partidos",
@@ -28469,7 +28469,7 @@
       "canales_abuelo": [
         "ESPN"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "La Liga, Otros partidos",
@@ -28493,7 +28493,7 @@
         "Disney+ Premium",
         "ESPN 3"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Bayern Munich",
@@ -28517,7 +28517,7 @@
         "Disney+ Premium",
         "ESPN Premium"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "La Liga",
@@ -28541,10 +28541,32 @@
         "ESPN 3",
         "Disney+ Premium"
       ],
+      "pasado": true
+    },
+    {
+      "fuente": "Otros partidos",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-05",
+      "hora": "09:00",
+      "equipos": [
+        "Nürnberg",
+        "VfL Bochum"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20121219112404_nuremberg.webp",
+        "https://static.futbolenlatv.com/img/32/20130225103025_bochum.webp"
+      ],
+      "canales": [
+        "Disney+ Premium"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium"
+      ],
       "pasado": false
     },
     {
-      "fuente": "Liverpool, Premier League",
+      "fuente": "Liverpool, Premier League, Otros partidos",
       "competicion": "Premier League",
       "competicion_logo": "https://static.futbolenlatv.com/img/32/20140605095816-Inglaterra.webp",
       "fecha": "2026-12-05",
@@ -28590,7 +28612,7 @@
       "pasado": false
     },
     {
-      "fuente": "La Liga",
+      "fuente": "La Liga, Otros partidos",
       "competicion": "La Liga EA Sports",
       "competicion_logo": "https://static.futbolenlatv.com/img/32/20130727123206-espana.webp",
       "fecha": "2026-12-05",
@@ -28604,6 +28626,8 @@
         "https://static.futbolenlatv.com/img/32/20121218091015_deportivo.webp"
       ],
       "canales": [
+        "Amazon Prime Video (Ver en vivo)",
+        "DAZN (Ver en directo)",
         "DGO",
         "DSports (610/1610)",
         "Paramount+"
@@ -28660,6 +28684,30 @@
       "pasado": false
     },
     {
+      "fuente": "La Liga, Otros partidos",
+      "competicion": "La Liga EA Sports",
+      "competicion_logo": "https://static.futbolenlatv.com/img/32/20130727123206-espana.webp",
+      "fecha": "2026-12-05",
+      "hora": "12:15",
+      "equipos": [
+        "Rayo Vallecano",
+        "Levante"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20121226112150_rayo-vallecano_(1).webp",
+        "https://static.futbolenlatv.com/img/32/20121218092930_levante.webp"
+      ],
+      "canales": [
+        "Disney+ Premium",
+        "ESPN 3"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium",
+        "ESPN 3"
+      ],
+      "pasado": false
+    },
+    {
       "fuente": "Otros partidos",
       "competicion": null,
       "competicion_logo": null,
@@ -28682,7 +28730,7 @@
       "pasado": false
     },
     {
-      "fuente": "Liverpool",
+      "fuente": "Liverpool, Premier League",
       "competicion": null,
       "competicion_logo": null,
       "fecha": "2026-12-05",
@@ -28694,6 +28742,30 @@
       "logos": [
         null,
         null
+      ],
+      "canales": [
+        "Disney+ Premium",
+        "ESPN"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium",
+        "ESPN"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Manchester United",
+      "competicion": "Premier League",
+      "competicion_logo": "https://static.futbolenlatv.com/img/32/20140605095816-Inglaterra.webp",
+      "fecha": "2026-12-05",
+      "hora": "13:35",
+      "equipos": [
+        "Manchester Utd.",
+        "Coventry City"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20121218101319_manchester-united.webp",
+        "https://static.futbolenlatv.com/img/32/20131008053036-coventry-city.webp"
       ],
       "canales": [
         "Disney+ Premium",
@@ -28836,10 +28908,12 @@
         null
       ],
       "canales": [
-        "Disney+ Premium"
+        "Disney+ Premium",
+        "ESPN"
       ],
       "canales_abuelo": [
-        "Disney+ Premium"
+        "Disney+ Premium",
+        "ESPN"
       ],
       "pasado": false
     },
@@ -28975,6 +29049,28 @@
       ],
       "canales_abuelo": [
         "ESPN 6"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Otros partidos",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-06",
+      "hora": "11:30",
+      "equipos": [
+        "Schalke 04",
+        "Borussia Dortmund"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20121218102045_schalke-04.webp",
+        "https://static.futbolenlatv.com/img/32/20121218101655_borussia-dortmund.webp"
+      ],
+      "canales": [
+        "ESPN Premium"
+      ],
+      "canales_abuelo": [
+        "ESPN Premium"
       ],
       "pasado": false
     },
@@ -29343,9 +29439,11 @@
         "https://static.futbolenlatv.com/img/32/20140822072150-slavia-praga.webp"
       ],
       "canales": [
+        "Disney+ Premium",
         "ESPN 2"
       ],
       "canales_abuelo": [
+        "Disney+ Premium",
         "ESPN 2"
       ],
       "pasado": false
@@ -29435,6 +29533,30 @@
       ],
       "canales_abuelo": [
         "Disney+ Premium"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Bayern Munich",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-08",
+      "hora": "21:00",
+      "equipos": [
+        "FC Bayern",
+        "Slavia Praha"
+      ],
+      "logos": [
+        null,
+        null
+      ],
+      "canales": [
+        "Disney+ Premium",
+        "ESPN 2"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium",
+        "ESPN 2"
       ],
       "pasado": false
     },
