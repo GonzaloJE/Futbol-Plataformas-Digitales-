@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-06T19:52:33",
+  "generado": "2026-12-08T01:16:04",
   "partidos": [
     {
       "fuente": "Copa del Rey",
@@ -28944,6 +28944,28 @@
       "competicion": "Liga de Primera Mercado Libre",
       "competicion_logo": "https://static.futbolenlatv.com/img/32/20150201102036-Chile.webp",
       "fecha": "2026-12-05",
+      "hora": "18:00",
+      "equipos": [
+        "Palestino",
+        "Everton VM"
+      ],
+      "logos": [
+        null,
+        null
+      ],
+      "canales": [
+        "TNT Sports Premium HD"
+      ],
+      "canales_abuelo": [
+        "TNT Sports Premium HD"
+      ],
+      "pasado": true
+    },
+    {
+      "fuente": "Liga de Primera (Chile)",
+      "competicion": "Liga de Primera Mercado Libre",
+      "competicion_logo": "https://static.futbolenlatv.com/img/32/20150201102036-Chile.webp",
+      "fecha": "2026-12-05",
       "hora": "20:30",
       "equipos": [
         "Huachipato",
@@ -29030,7 +29052,7 @@
         "Disney+ Premium",
         "ESPN 3"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Otros partidos",
@@ -29052,7 +29074,7 @@
       "canales_abuelo": [
         "ESPN 7"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Otros partidos",
@@ -29074,7 +29096,7 @@
       "canales_abuelo": [
         "ESPN 6"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "La Liga, Otros partidos",
@@ -29100,7 +29122,7 @@
       "canales_abuelo": [
         "DGO"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Premier League, Otros partidos",
@@ -29124,7 +29146,7 @@
         "Disney+ Premium",
         "ESPN"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Otros partidos",
@@ -29146,7 +29168,7 @@
       "canales_abuelo": [
         "ESPN 4"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Otros partidos",
@@ -29168,7 +29190,7 @@
       "canales_abuelo": [
         "ESPN Premium"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Liga de Primera (Chile), Otros partidos",
@@ -29191,7 +29213,7 @@
       "canales_abuelo": [
         "TNT Sports Premium"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Real Madrid",
@@ -29217,7 +29239,7 @@
       "canales_abuelo": [
         "DGO"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Arsenal",
@@ -29241,7 +29263,7 @@
         "Disney+ Premium",
         "ESPN"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Otros partidos",
@@ -29263,7 +29285,7 @@
       "canales_abuelo": [
         "ESPN 2"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Real Madrid",
@@ -29289,7 +29311,7 @@
       "canales_abuelo": [
         "DGO"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Real Betis, La Liga",
@@ -29313,7 +29335,7 @@
         "Disney+ Premium",
         "ESPN 2"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Arsenal",
@@ -29337,10 +29359,10 @@
         "Disney+ Premium",
         "ESPN"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
-      "fuente": "Colo Colo",
+      "fuente": "Colo Colo, Liga de Primera (Chile)",
       "competicion": "Liga de Primera Mercado Libre",
       "competicion_logo": "https://static.futbolenlatv.com/img/32/20150201102036-Chile.webp",
       "fecha": "2026-12-06",
@@ -29360,7 +29382,7 @@
       "canales_abuelo": [
         "TNT Sports Premium"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Otros partidos",
@@ -29382,7 +29404,7 @@
       "canales_abuelo": [
         "TNT Sports"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Real Betis",
@@ -29406,7 +29428,7 @@
         "Disney+ Premium",
         "ESPN 2"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Boca Juniors",
@@ -29430,7 +29452,7 @@
         "Disney+ Premium",
         "ESPN"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Colo Colo",
@@ -29453,7 +29475,7 @@
       "canales_abuelo": [
         "TNT Sports Premium"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Boca Juniors",
@@ -29477,7 +29499,100 @@
         "Disney+ Premium",
         "ESPN"
       ],
-      "pasado": false
+      "pasado": true
+    },
+    {
+      "fuente": "1/4 de Final",
+      "competicion": "1/4 de Final",
+      "competicion_logo": null,
+      "fecha": "2026-12-07",
+      "hora": "10:00",
+      "equipos": [
+        "Japón",
+        "Francia"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20130208071559_japon.webp",
+        "https://static.futbolenlatv.com/img/32/20130124053558_francia.webp"
+      ],
+      "canales": [
+        "DGO",
+        "DSports 2 (612/1612)",
+        "Paramount+"
+      ],
+      "canales_abuelo": [
+        "DGO"
+      ],
+      "pasado": true
+    },
+    {
+      "fuente": "Fase Liga",
+      "competicion": "Fase Liga",
+      "competicion_logo": null,
+      "fecha": "2026-12-07",
+      "hora": "13:00",
+      "equipos": [
+        "Al Qadisiya",
+        "Al Shamal"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20240129094116-al-qadisiya-fc.webp",
+        "https://static.futbolenlatv.com/img/32/20160124041710-al-shamal.webp"
+      ],
+      "canales": [
+        "Disney+ Premium",
+        "ESPN 4"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium",
+        "ESPN 4"
+      ],
+      "pasado": true
+    },
+    {
+      "fuente": "Otros partidos",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-07",
+      "hora": "14:30",
+      "equipos": [
+        "Venezia FC",
+        "Sassuolo"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20220907172129-venezia-fc.webp",
+        "https://static.futbolenlatv.com/img/32/20130412053356_sassuolo.webp"
+      ],
+      "canales": [
+        "ESPN"
+      ],
+      "canales_abuelo": [
+        "ESPN"
+      ],
+      "pasado": true
+    },
+    {
+      "fuente": "La Liga",
+      "competicion": "La Liga EA Sports",
+      "competicion_logo": "https://static.futbolenlatv.com/img/32/20130727123206-espana.webp",
+      "fecha": "2026-12-07",
+      "hora": "17:00",
+      "equipos": [
+        "Sevilla FC",
+        "Málaga"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20121218093043_sevilla.webp",
+        "https://static.futbolenlatv.com/img/32/20130729013601-malaga.webp"
+      ],
+      "canales": [
+        "DGO",
+        "DSports (610/1610)"
+      ],
+      "canales_abuelo": [
+        "DGO"
+      ],
+      "pasado": true
     },
     {
       "fuente": "Champions League",
@@ -29504,7 +29619,7 @@
       "pasado": false
     },
     {
-      "fuente": "Champions League",
+      "fuente": "Champions League, Fase Liga",
       "competicion": "Champions League Fase Liga",
       "competicion_logo": "https://static.futbolenlatv.com/img/32/20171009063756-champions-league.webp",
       "fecha": "2026-12-08",
@@ -29552,7 +29667,7 @@
       "pasado": false
     },
     {
-      "fuente": "Manchester United, Champions League",
+      "fuente": "Manchester United, Champions League, Fase Liga",
       "competicion": "Champions League Fase Liga",
       "competicion_logo": "https://static.futbolenlatv.com/img/32/20171009063756-champions-league.webp",
       "fecha": "2026-12-08",
@@ -29576,7 +29691,7 @@
       "pasado": false
     },
     {
-      "fuente": "Bayern Munich, Champions League",
+      "fuente": "Bayern Munich, Champions League, Fase Liga",
       "competicion": "Champions League Fase Liga",
       "competicion_logo": "https://static.futbolenlatv.com/img/32/20171009063756-champions-league.webp",
       "fecha": "2026-12-08",
@@ -29622,7 +29737,7 @@
       "pasado": false
     },
     {
-      "fuente": "Champions League",
+      "fuente": "Champions League, Fase Liga",
       "competicion": "Champions League Fase Liga",
       "competicion_logo": "https://static.futbolenlatv.com/img/32/20171009063756-champions-league.webp",
       "fecha": "2026-12-08",
@@ -29644,7 +29759,7 @@
       "pasado": false
     },
     {
-      "fuente": "Champions League",
+      "fuente": "Champions League, Fase Liga",
       "competicion": "Champions League Fase Liga",
       "competicion_logo": "https://static.futbolenlatv.com/img/32/20171009063756-champions-league.webp",
       "fecha": "2026-12-08",
@@ -29806,6 +29921,28 @@
       "pasado": false
     },
     {
+      "fuente": "La Liga",
+      "competicion": "La Liga EA Sports",
+      "competicion_logo": "https://static.futbolenlatv.com/img/32/20130727123206-espana.webp",
+      "fecha": "2026-12-09",
+      "hora": "16:00",
+      "equipos": [
+        "Rayo Vallecano",
+        "Athletic Club"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20121226112150_rayo-vallecano_(1).webp",
+        "https://static.futbolenlatv.com/img/32/20121218093611_bilbao.webp"
+      ],
+      "canales": [
+        "Disney+ Premium"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium"
+      ],
+      "pasado": false
+    },
+    {
       "fuente": "Real Madrid, Arsenal",
       "competicion": "Champions League Fase Liga",
       "competicion_logo": "https://static.futbolenlatv.com/img/32/20171009063756-champions-league.webp",
@@ -29924,6 +30061,56 @@
       "canales_abuelo": [
         "Disney+ Premium",
         "ESPN 3"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Real Madrid, Arsenal",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-09",
+      "hora": "21:00",
+      "equipos": [
+        "Arsenal",
+        "Real Madrid"
+      ],
+      "logos": [
+        null,
+        null
+      ],
+      "canales": [
+        "Disney+ Premium",
+        "ESPN 5",
+        "ESPN Premium"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium",
+        "ESPN 5",
+        "ESPN Premium"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Liverpool",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-09",
+      "hora": "21:00",
+      "equipos": [
+        "Liverpool",
+        "FC Porto"
+      ],
+      "logos": [
+        null,
+        null
+      ],
+      "canales": [
+        "Disney+ Premium",
+        "ESPN 2"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium",
+        "ESPN 2"
       ],
       "pasado": false
     },
@@ -30062,6 +30249,28 @@
       "pasado": false
     },
     {
+      "fuente": "Otros partidos",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-10",
+      "hora": "18:00",
+      "equipos": [
+        "U de Chile",
+        "Coquimbo Unido"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20130214022450_u-de-chile.webp",
+        "https://static.futbolenlatv.com/img/32/20140830043936-coquimbo-unido.webp"
+      ],
+      "canales": [
+        "TNT Sports Premium"
+      ],
+      "canales_abuelo": [
+        "TNT Sports Premium"
+      ],
+      "pasado": false
+    },
+    {
       "fuente": "Europa League",
       "competicion": null,
       "competicion_logo": null,
@@ -30104,6 +30313,28 @@
       ],
       "canales_abuelo": [
         "ESPN"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Premier League",
+      "competicion": "Premier League",
+      "competicion_logo": "https://static.futbolenlatv.com/img/32/20140605095816-Inglaterra.webp",
+      "fecha": "2026-12-12",
+      "hora": "12:00",
+      "equipos": [
+        "Liverpool",
+        "Leeds Utd"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20240923180620-liverpool.webp",
+        "https://static.futbolenlatv.com/img/32/20130207050812_leeds-united.webp"
+      ],
+      "canales": [
+        "Disney+ Premium"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium"
       ],
       "pasado": false
     },
