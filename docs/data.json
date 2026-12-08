@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-08T01:16:04",
+  "generado": "2026-12-08T23:06:39",
   "partidos": [
     {
       "fuente": "Copa del Rey",
@@ -29817,10 +29817,12 @@
         null
       ],
       "canales": [
-        "Disney+ Premium"
+        "Disney+ Premium",
+        "ESPN"
       ],
       "canales_abuelo": [
-        "Disney+ Premium"
+        "Disney+ Premium",
+        "ESPN"
       ],
       "pasado": false
     },
@@ -30033,10 +30035,12 @@
         null
       ],
       "canales": [
-        "Disney+ Premium"
+        "Disney+ Premium",
+        "ESPN"
       ],
       "canales_abuelo": [
-        "Disney+ Premium"
+        "Disney+ Premium",
+        "ESPN"
       ],
       "pasado": false
     },
@@ -30329,6 +30333,28 @@
       "logos": [
         "https://static.futbolenlatv.com/img/32/20240923180620-liverpool.webp",
         "https://static.futbolenlatv.com/img/32/20130207050812_leeds-united.webp"
+      ],
+      "canales": [
+        "Disney+ Premium"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Premier League",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-12",
+      "hora": "16:00",
+      "equipos": [
+        "Liverpool",
+        "Leeds Utd"
+      ],
+      "logos": [
+        null,
+        null
       ],
       "canales": [
         "Disney+ Premium"
