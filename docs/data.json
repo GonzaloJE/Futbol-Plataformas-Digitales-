@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-11T05:17:57",
+  "generado": "2026-12-12T05:07:00",
   "partidos": [
     {
       "fuente": "Copa del Rey",
@@ -30497,7 +30497,7 @@
       "canales_abuelo": [
         "Disney+ Premium"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Otros partidos",
@@ -30519,7 +30519,7 @@
       "canales_abuelo": [
         "ESPN Premium"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "La Liga, Otros partidos",
@@ -30543,7 +30543,7 @@
         "Disney+ Premium",
         "ESPN"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Otros partidos",
@@ -30565,7 +30565,7 @@
       "canales_abuelo": [
         "ESPN 7"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "La Liga",
@@ -30589,6 +30589,28 @@
         "ESPN",
         "Disney+ Premium"
       ],
+      "pasado": true
+    },
+    {
+      "fuente": "Otros partidos",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-12",
+      "hora": "09:00",
+      "equipos": [
+        "Hertha Berlin",
+        "Darmstadt 98"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20130126034953_hertha_berlin.webp",
+        "https://static.futbolenlatv.com/img/32/20140327100328-darmstadt-98.webp"
+      ],
+      "canales": [
+        "Disney+ Premium"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium"
+      ],
       "pasado": false
     },
     {
@@ -30610,6 +30632,30 @@
       ],
       "canales_abuelo": [
         "ESPN 5"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "La Liga, Otros partidos",
+      "competicion": "La Liga EA Sports",
+      "competicion_logo": "https://static.futbolenlatv.com/img/32/20130727123206-espana.webp",
+      "fecha": "2026-12-12",
+      "hora": "10:00",
+      "equipos": [
+        "Levante",
+        "Alavés"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20121218092930_levante.webp",
+        "https://static.futbolenlatv.com/img/32/20210127191233-alaves-esports.webp"
+      ],
+      "canales": [
+        "Disney+ Premium",
+        "ESPN"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium",
+        "ESPN"
       ],
       "pasado": false
     },
@@ -30656,6 +30702,28 @@
       ],
       "canales_abuelo": [
         "DGO"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Otros partidos",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-12",
+      "hora": "11:30",
+      "equipos": [
+        "Borussia Dortmund",
+        "Augsburg"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20121218101655_borussia-dortmund.webp",
+        "https://static.futbolenlatv.com/img/32/20121218101607_augsburgo.webp"
+      ],
+      "canales": [
+        "ESPN Premium"
+      ],
+      "canales_abuelo": [
+        "ESPN Premium"
       ],
       "pasado": false
     },
@@ -30724,6 +30792,30 @@
       ],
       "canales_abuelo": [
         "DGO"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "La Liga",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-12",
+      "hora": "14:00",
+      "equipos": [
+        "Levante",
+        "Alavés"
+      ],
+      "logos": [
+        null,
+        null
+      ],
+      "canales": [
+        "ESPN",
+        "Disney+ Premium"
+      ],
+      "canales_abuelo": [
+        "ESPN",
+        "Disney+ Premium"
       ],
       "pasado": false
     },
@@ -30860,12 +30952,12 @@
         null
       ],
       "canales": [
-        "ESPN 2",
-        "Disney+ Premium"
+        "Disney+ Premium",
+        "ESPN 2"
       ],
       "canales_abuelo": [
-        "ESPN 2",
-        "Disney+ Premium"
+        "Disney+ Premium",
+        "ESPN 2"
       ],
       "pasado": false
     },
@@ -30960,6 +31052,28 @@
       ],
       "canales_abuelo": [
         "ESPN 4"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Otros partidos",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-13",
+      "hora": "13:00",
+      "equipos": [
+        "Fenerbahçe",
+        "Trabzonspor"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20121221105219_fenerbahçe.webp",
+        "https://static.futbolenlatv.com/img/32/20130410022225_trabzonspor.webp"
+      ],
+      "canales": [
+        "ESPN 7"
+      ],
+      "canales_abuelo": [
+        "ESPN 7"
       ],
       "pasado": false
     },
@@ -31106,6 +31220,29 @@
       "pasado": false
     },
     {
+      "fuente": "Colo Colo, Final",
+      "competicion": "Copa Chile Final",
+      "competicion_logo": "https://static.futbolenlatv.com/img/32/20150201102036-Chile.webp",
+      "fecha": "2026-12-13",
+      "hora": "18:00",
+      "equipos": [
+        "Colo Colo",
+        "U de Chile"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20130208052500_colo-colo.webp",
+        "https://static.futbolenlatv.com/img/32/20130214022450_u-de-chile.webp"
+      ],
+      "canales": [
+        "HBO MAX",
+        "TNT Sports Premium"
+      ],
+      "canales_abuelo": [
+        "TNT Sports Premium"
+      ],
+      "pasado": false
+    },
+    {
       "fuente": "Manchester United",
       "competicion": null,
       "competicion_logo": null,
@@ -31164,14 +31301,37 @@
         null
       ],
       "canales": [
-        "DGO",
         "Amazon Prime Video (Ver en vivo)",
-        "Paramount+",
         "DAZN (Ver en directo)",
-        "DSports (610/1610)"
+        "DGO",
+        "DSports (610/1610)",
+        "Paramount+"
       ],
       "canales_abuelo": [
         "DGO"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Colo Colo",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-13",
+      "hora": "22:00",
+      "equipos": [
+        "Colo Colo",
+        "U de Chile"
+      ],
+      "logos": [
+        null,
+        null
+      ],
+      "canales": [
+        "HBO MAX",
+        "TNT Sports Premium"
+      ],
+      "canales_abuelo": [
+        "TNT Sports Premium"
       ],
       "pasado": false
     },
