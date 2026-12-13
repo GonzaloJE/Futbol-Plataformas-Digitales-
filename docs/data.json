@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-12T05:07:00",
+  "generado": "2026-12-13T03:55:48",
   "partidos": [
     {
       "fuente": "Copa del Rey",
@@ -30611,7 +30611,7 @@
       "canales_abuelo": [
         "Disney+ Premium"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Otros partidos",
@@ -30633,7 +30633,7 @@
       "canales_abuelo": [
         "ESPN 5"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "La Liga, Otros partidos",
@@ -30657,7 +30657,7 @@
         "Disney+ Premium",
         "ESPN"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Otros partidos",
@@ -30679,7 +30679,7 @@
       "canales_abuelo": [
         "ESPN 3"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Otros partidos",
@@ -30703,7 +30703,7 @@
       "canales_abuelo": [
         "DGO"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Otros partidos",
@@ -30725,7 +30725,7 @@
       "canales_abuelo": [
         "ESPN Premium"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Premier League, Liverpool",
@@ -30747,7 +30747,7 @@
       "canales_abuelo": [
         "Disney+ Premium"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Premier League",
@@ -30769,7 +30769,7 @@
       "canales_abuelo": [
         "ESPN"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "La Liga, Otros partidos",
@@ -30793,7 +30793,7 @@
       "canales_abuelo": [
         "DGO"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "La Liga",
@@ -30817,7 +30817,7 @@
         "ESPN",
         "Disney+ Premium"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Manchester City",
@@ -30841,7 +30841,7 @@
         "Disney+ Premium",
         "ESPN"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "FC Barcelona, La Liga, Otros partidos",
@@ -30865,7 +30865,7 @@
         "Disney+ Premium",
         "ESPN 2"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Premier League, Liverpool",
@@ -30887,7 +30887,7 @@
       "canales_abuelo": [
         "Disney+ Premium"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Real Betis",
@@ -30911,7 +30911,7 @@
         "Disney+ Premium",
         "ESPN 2"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Manchester City",
@@ -30935,7 +30935,7 @@
         "Disney+ Premium",
         "ESPN"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "FC Barcelona",
@@ -30959,7 +30959,7 @@
         "Disney+ Premium",
         "ESPN 2"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Real Betis",
@@ -30983,10 +30983,80 @@
         "ESPN 2",
         "Disney+ Premium"
       ],
+      "pasado": true
+    },
+    {
+      "fuente": "Otros partidos",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-13",
+      "hora": "08:15",
+      "equipos": [
+        "PSV Eindhoven",
+        "SC Telstar"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20121219035535_psv-eindhoven.webp",
+        "https://static.futbolenlatv.com/img/32/20191212085713-sc-telstar.webp"
+      ],
+      "canales": [
+        "Disney+ Premium",
+        "ESPN 3"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium",
+        "ESPN 3"
+      ],
       "pasado": false
     },
     {
-      "fuente": "Arsenal",
+      "fuente": "Otros partidos",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-13",
+      "hora": "08:30",
+      "equipos": [
+        "Lazio",
+        "AS Roma"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20121219035121_lazio.webp",
+        "https://static.futbolenlatv.com/img/32/20190415081153-roma.webp"
+      ],
+      "canales": [
+        "ESPN"
+      ],
+      "canales_abuelo": [
+        "ESPN"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "La Liga, Otros partidos",
+      "competicion": "La Liga EA Sports",
+      "competicion_logo": "https://static.futbolenlatv.com/img/32/20130727123206-espana.webp",
+      "fecha": "2026-12-13",
+      "hora": "10:00",
+      "equipos": [
+        "At. Madrid",
+        "Valencia CF"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20240712123854-at-madrid.webp",
+        "https://static.futbolenlatv.com/img/32/20151004120005-valencia.webp"
+      ],
+      "canales": [
+        "DGO",
+        "DSports (610/1610)",
+        "Paramount+"
+      ],
+      "canales_abuelo": [
+        "DGO"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Arsenal, Premier League",
       "competicion": "Premier League",
       "competicion_logo": "https://static.futbolenlatv.com/img/32/20140605095816-Inglaterra.webp",
       "fecha": "2026-12-13",
@@ -31010,7 +31080,7 @@
       "pasado": false
     },
     {
-      "fuente": "Inter de Milan",
+      "fuente": "Inter de Milan, Otros partidos",
       "competicion": "Serie A Italiana",
       "competicion_logo": "https://static.futbolenlatv.com/img/32/20130727123437-Italia.webp",
       "fecha": "2026-12-13",
@@ -31048,9 +31118,11 @@
         "https://static.futbolenlatv.com/img/32/20121218093611_bilbao.webp"
       ],
       "canales": [
+        "Disney+ Premium",
         "ESPN 4"
       ],
       "canales_abuelo": [
+        "Disney+ Premium",
         "ESPN 4"
       ],
       "pasado": false
@@ -31078,7 +31150,7 @@
       "pasado": false
     },
     {
-      "fuente": "Bayern Munich",
+      "fuente": "Bayern Munich, Otros partidos",
       "competicion": "Bundesliga",
       "competicion_logo": "https://static.futbolenlatv.com/img/32/20130727123343-Alemania.webp",
       "fecha": "2026-12-13",
@@ -31102,7 +31174,33 @@
       "pasado": false
     },
     {
-      "fuente": "Arsenal",
+      "fuente": "La Liga",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-13",
+      "hora": "14:00",
+      "equipos": [
+        "At. Madrid",
+        "Valencia CF"
+      ],
+      "logos": [
+        null,
+        null
+      ],
+      "canales": [
+        "DGO",
+        "Amazon Prime Video (Ver en vivo)",
+        "Paramount+",
+        "DAZN (Ver en directo)",
+        "DSports (610/1610)"
+      ],
+      "canales_abuelo": [
+        "DGO"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Arsenal, Premier League",
       "competicion": null,
       "competicion_logo": null,
       "fecha": "2026-12-13",
@@ -31186,6 +31284,8 @@
         "https://static.futbolenlatv.com/img/32/20121218093507_osasuna.webp"
       ],
       "canales": [
+        "Amazon Prime Video (Ver en vivo)",
+        "DAZN (Ver en directo)",
         "DGO",
         "DSports (610/1610)",
         "Paramount+"
@@ -31358,7 +31458,7 @@
       "pasado": false
     },
     {
-      "fuente": "Copa del Rey",
+      "fuente": "Copa del Rey, Real Betis",
       "competicion": "Copa del Rey 1/16 de Final",
       "competicion_logo": "https://static.futbolenlatv.com/img/32/20130727123206-espana.webp",
       "fecha": "2026-12-15",
@@ -31402,7 +31502,31 @@
       "pasado": false
     },
     {
-      "fuente": "Copa del Rey",
+      "fuente": "Manchester City",
+      "competicion": "EFL Carabao Cup 1/4 de Final",
+      "competicion_logo": "https://static.futbolenlatv.com/img/32/20140605095816-Inglaterra.webp",
+      "fecha": "2026-12-15",
+      "hora": "17:00",
+      "equipos": [
+        "Manchester City",
+        "Bradford City"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20160723124026-manchester-city.webp",
+        "https://static.futbolenlatv.com/img/32/20130502102727_bradford-city.webp"
+      ],
+      "canales": [
+        "Disney+ Premium",
+        "ESPN"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium",
+        "ESPN"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Copa del Rey, Real Betis",
       "competicion": null,
       "competicion_logo": null,
       "fecha": "2026-12-15",
@@ -31446,6 +31570,52 @@
       "pasado": false
     },
     {
+      "fuente": "Manchester City",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-15",
+      "hora": "21:00",
+      "equipos": [
+        "Manchester City",
+        "Bradford City"
+      ],
+      "logos": [
+        null,
+        null
+      ],
+      "canales": [
+        "ESPN",
+        "Disney+ Premium"
+      ],
+      "canales_abuelo": [
+        "ESPN",
+        "Disney+ Premium"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "1/4 de Final",
+      "competicion": "1/4 de Final",
+      "competicion_logo": null,
+      "fecha": "2026-12-16",
+      "hora": "16:30",
+      "equipos": [
+        "Crystal Palace",
+        "Sunderland"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20200619100938-crystal-palace.webp",
+        "https://static.futbolenlatv.com/img/32/20121218101008_sunderland.webp"
+      ],
+      "canales": [
+        "ESPN 5"
+      ],
+      "canales_abuelo": [
+        "ESPN 5"
+      ],
+      "pasado": false
+    },
+    {
       "fuente": "Liverpool",
       "competicion": "EFL Carabao Cup 1/4 de Final",
       "competicion_logo": "https://static.futbolenlatv.com/img/32/20140605095816-Inglaterra.webp",
@@ -31460,10 +31630,36 @@
         "https://static.futbolenlatv.com/img/32/20130704095739-bournemouth.webp"
       ],
       "canales": [
+        "Disney+ Premium",
         "ESPN"
       ],
       "canales_abuelo": [
+        "Disney+ Premium",
         "ESPN"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Liverpool",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-16",
+      "hora": "21:00",
+      "equipos": [
+        "Liverpool",
+        "Bournemouth"
+      ],
+      "logos": [
+        null,
+        null
+      ],
+      "canales": [
+        "ESPN",
+        "Disney+ Premium"
+      ],
+      "canales_abuelo": [
+        "ESPN",
+        "Disney+ Premium"
       ],
       "pasado": false
     },
