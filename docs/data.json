@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-13T03:55:48",
+  "generado": "2026-12-14T03:17:06",
   "partidos": [
     {
       "fuente": "Copa del Rey",
@@ -31007,7 +31007,7 @@
         "Disney+ Premium",
         "ESPN 3"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Otros partidos",
@@ -31029,7 +31029,7 @@
       "canales_abuelo": [
         "ESPN"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "La Liga, Otros partidos",
@@ -31053,7 +31053,7 @@
       "canales_abuelo": [
         "DGO"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Arsenal, Premier League",
@@ -31077,7 +31077,7 @@
         "Disney+ Premium",
         "ESPN"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Inter de Milan, Otros partidos",
@@ -31101,7 +31101,7 @@
         "Disney+ Premium",
         "ESPN 2"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "La Liga, Otros partidos",
@@ -31125,7 +31125,7 @@
         "Disney+ Premium",
         "ESPN 4"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Otros partidos",
@@ -31147,7 +31147,7 @@
       "canales_abuelo": [
         "ESPN 7"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Bayern Munich, Otros partidos",
@@ -31171,7 +31171,7 @@
         "Disney+ Premium",
         "ESPN Premium"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "La Liga",
@@ -31197,7 +31197,7 @@
       "canales_abuelo": [
         "DGO"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Arsenal, Premier League",
@@ -31221,7 +31221,7 @@
         "Disney+ Premium",
         "ESPN"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Inter de Milan",
@@ -31245,7 +31245,7 @@
         "Disney+ Premium",
         "ESPN 2"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Manchester United",
@@ -31267,7 +31267,7 @@
       "canales_abuelo": [
         "Disney+ Premium"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Real Madrid",
@@ -31293,7 +31293,7 @@
       "canales_abuelo": [
         "DGO"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Bayern Munich",
@@ -31317,7 +31317,7 @@
         "Disney+ Premium",
         "ESPN Premium"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Colo Colo, Final",
@@ -31340,7 +31340,7 @@
       "canales_abuelo": [
         "TNT Sports Premium"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Manchester United",
@@ -31362,7 +31362,7 @@
       "canales_abuelo": [
         "Disney+ Premium"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Liguilla Final",
@@ -31384,7 +31384,7 @@
       "canales_abuelo": [
         "TNT Sports Premium"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Real Madrid",
@@ -31410,7 +31410,7 @@
       "canales_abuelo": [
         "DGO"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Colo Colo",
@@ -31433,10 +31433,56 @@
       "canales_abuelo": [
         "TNT Sports Premium"
       ],
+      "pasado": true
+    },
+    {
+      "fuente": "Otros partidos",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-14",
+      "hora": "14:00",
+      "equipos": [
+        "Gaziantep FK",
+        "Besiktas"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20241112192551-gaziantep-fk.webp",
+        "https://static.futbolenlatv.com/img/32/20130815104433-besiktas.webp"
+      ],
+      "canales": [
+        "Disney+ Premium",
+        "ESPN 7"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium",
+        "ESPN 7"
+      ],
       "pasado": false
     },
     {
-      "fuente": "Premier League",
+      "fuente": "Otros partidos",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-14",
+      "hora": "14:30",
+      "equipos": [
+        "Atalanta",
+        "Genoa"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20121219034958_atalanta.webp",
+        "https://static.futbolenlatv.com/img/32/20121219034524_génova.webp"
+      ],
+      "canales": [
+        "ESPN"
+      ],
+      "canales_abuelo": [
+        "ESPN"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Premier League, Otros partidos",
       "competicion": "Premier League",
       "competicion_logo": "https://static.futbolenlatv.com/img/32/20140605095816-Inglaterra.webp",
       "fecha": "2026-12-14",
@@ -31454,6 +31500,56 @@
       ],
       "canales_abuelo": [
         "ESPN 2"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "La Liga, Otros partidos",
+      "competicion": "La Liga EA Sports",
+      "competicion_logo": "https://static.futbolenlatv.com/img/32/20130727123206-espana.webp",
+      "fecha": "2026-12-14",
+      "hora": "17:00",
+      "equipos": [
+        "Espanyol",
+        "Celta"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20121218093321_espanol.webp",
+        "https://static.futbolenlatv.com/img/32/20121218091134_celta.webp"
+      ],
+      "canales": [
+        "DGO",
+        "DSports (610/1610)",
+        "Paramount+"
+      ],
+      "canales_abuelo": [
+        "DGO"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "La Liga",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-14",
+      "hora": "21:00",
+      "equipos": [
+        "Espanyol",
+        "Celta"
+      ],
+      "logos": [
+        null,
+        null
+      ],
+      "canales": [
+        "DGO",
+        "Amazon Prime Video (Ver en vivo)",
+        "Paramount+",
+        "DAZN (Ver en directo)",
+        "DSports (610/1610)"
+      ],
+      "canales_abuelo": [
+        "DGO"
       ],
       "pasado": false
     },
@@ -31584,12 +31680,12 @@
         null
       ],
       "canales": [
-        "ESPN",
-        "Disney+ Premium"
+        "Disney+ Premium",
+        "ESPN"
       ],
       "canales_abuelo": [
-        "ESPN",
-        "Disney+ Premium"
+        "Disney+ Premium",
+        "ESPN"
       ],
       "pasado": false
     },
@@ -31640,6 +31736,28 @@
       "pasado": false
     },
     {
+      "fuente": "Fase Liga",
+      "competicion": "Fase Liga",
+      "competicion_logo": null,
+      "fecha": "2026-12-16",
+      "hora": "17:00",
+      "equipos": [
+        "AS Roma Femenino",
+        "Real Madrid Femenino"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20150914073021-Roma.webp",
+        "https://static.futbolenlatv.com/img/32/20200916192901-real-madrid-femenino.webp"
+      ],
+      "canales": [
+        "ESPN 4"
+      ],
+      "canales_abuelo": [
+        "ESPN 4"
+      ],
+      "pasado": false
+    },
+    {
       "fuente": "Liverpool",
       "competicion": null,
       "competicion_logo": null,
@@ -31654,12 +31772,12 @@
         null
       ],
       "canales": [
-        "ESPN",
-        "Disney+ Premium"
+        "Disney+ Premium",
+        "ESPN"
       ],
       "canales_abuelo": [
-        "ESPN",
-        "Disney+ Premium"
+        "Disney+ Premium",
+        "ESPN"
       ],
       "pasado": false
     },
@@ -31676,6 +31794,142 @@
       "logos": [
         "https://static.futbolenlatv.com/img/32/20140517114402-real-avila.webp",
         "https://static.futbolenlatv.com/img/32/20160725122745-real-madrid.webp"
+      ],
+      "canales": [
+        "Disney+ Premium"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Bayern Munich, Otros partidos",
+      "competicion": "Bundesliga",
+      "competicion_logo": "https://static.futbolenlatv.com/img/32/20130727123343-Alemania.webp",
+      "fecha": "2026-12-18",
+      "hora": "16:30",
+      "equipos": [
+        "FC Bayern",
+        "Werder Bremen"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20121218101641_bayern-munich.webp",
+        "https://static.futbolenlatv.com/img/32/20121218102210_werder-bremen.webp"
+      ],
+      "canales": [
+        "Disney+ Premium",
+        "ESPN Premium"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium",
+        "ESPN Premium"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Inter de Milan",
+      "competicion": "Serie A Italiana",
+      "competicion_logo": "https://static.futbolenlatv.com/img/32/20130727123437-Italia.webp",
+      "fecha": "2026-12-18",
+      "hora": "16:45",
+      "equipos": [
+        "US Lecce",
+        "Inter Milan"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20160727113448-us-lecce.webp",
+        "https://static.futbolenlatv.com/img/32/20210330172154-inter-milan.webp"
+      ],
+      "canales": [
+        "Disney+ Premium"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Bayern Munich",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-18",
+      "hora": "20:30",
+      "equipos": [
+        "FC Bayern",
+        "Werder Bremen"
+      ],
+      "logos": [
+        null,
+        null
+      ],
+      "canales": [
+        "Disney+ Premium",
+        "ESPN Premium"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium",
+        "ESPN Premium"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Inter de Milan",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-18",
+      "hora": "20:45",
+      "equipos": [
+        "US Lecce",
+        "Inter Milan"
+      ],
+      "logos": [
+        null,
+        null
+      ],
+      "canales": [
+        "Disney+ Premium"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Arsenal, Manchester United",
+      "competicion": "Premier League",
+      "competicion_logo": "https://static.futbolenlatv.com/img/32/20140605095816-Inglaterra.webp",
+      "fecha": "2026-12-20",
+      "hora": "13:30",
+      "equipos": [
+        "Arsenal",
+        "Manchester Utd."
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20121218091224_arsenal.webp",
+        "https://static.futbolenlatv.com/img/32/20121218101319_manchester-united.webp"
+      ],
+      "canales": [
+        "Disney+ Premium"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Arsenal, Manchester United",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-20",
+      "hora": "17:30",
+      "equipos": [
+        "Arsenal",
+        "Manchester Utd."
+      ],
+      "logos": [
+        null,
+        null
       ],
       "canales": [
         "Disney+ Premium"
