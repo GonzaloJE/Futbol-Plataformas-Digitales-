@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16T05:34:39",
+  "generado": "2026-12-16T20:47:22",
   "partidos": [
     {
       "fuente": "Copa del Rey",
@@ -32169,11 +32169,11 @@
         null
       ],
       "canales": [
-        "DGO",
         "Amazon Prime Video (Ver en vivo)",
-        "Paramount+",
         "DAZN (Ver en directo)",
-        "DSports (610/1610)"
+        "DGO",
+        "DSports (610/1610)",
+        "Paramount+"
       ],
       "canales_abuelo": [
         "DGO"
@@ -32290,6 +32290,32 @@
         "DGO",
         "DSports (610/1610)",
         "Paramount+"
+      ],
+      "canales_abuelo": [
+        "DGO"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Real Betis",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-21",
+      "hora": "21:00",
+      "equipos": [
+        "Athletic Club",
+        "Real Betis"
+      ],
+      "logos": [
+        null,
+        null
+      ],
+      "canales": [
+        "DGO",
+        "Amazon Prime Video (Ver en vivo)",
+        "Paramount+",
+        "DAZN (Ver en directo)",
+        "DSports (610/1610)"
       ],
       "canales_abuelo": [
         "DGO"
