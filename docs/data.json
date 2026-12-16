@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-15T09:29:53",
+  "generado": "2026-12-16T05:34:39",
   "partidos": [
     {
       "fuente": "Copa del Rey",
@@ -31596,7 +31596,7 @@
       "canales_abuelo": [
         "Disney+ Premium"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "FC Barcelona, Copa del Rey, 1/16 de Final",
@@ -31620,7 +31620,7 @@
         "Disney+ Premium",
         "ESPN 2"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Manchester City, 1/4 de Final",
@@ -31644,7 +31644,7 @@
         "Disney+ Premium",
         "ESPN"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "1/8 de final",
@@ -31668,7 +31668,7 @@
       "canales_abuelo": [
         "DGO"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Copa del Rey, Real Betis",
@@ -31690,7 +31690,7 @@
       "canales_abuelo": [
         "Disney+ Premium"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "FC Barcelona",
@@ -31714,7 +31714,7 @@
         "Disney+ Premium",
         "ESPN 2"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Manchester City",
@@ -31737,6 +31737,52 @@
       "canales_abuelo": [
         "Disney+ Premium",
         "ESPN"
+      ],
+      "pasado": true
+    },
+    {
+      "fuente": "1/16 de Final",
+      "competicion": "1/16 de Final",
+      "competicion_logo": null,
+      "fecha": "2026-12-16",
+      "hora": "14:45",
+      "equipos": [
+        "GVVV",
+        "Feyenoord"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20191212085809-gvvv.webp",
+        "https://static.futbolenlatv.com/img/32/20121219035748_feyenoord.webp"
+      ],
+      "canales": [
+        "DGO",
+        "DSports 2 (612/1612)",
+        "Paramount+"
+      ],
+      "canales_abuelo": [
+        "DGO"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Copa del Rey, 1/16 de Final",
+      "competicion": "Copa del Rey 1/16 de Final",
+      "competicion_logo": "https://static.futbolenlatv.com/img/32/20130727123206-espana.webp",
+      "fecha": "2026-12-16",
+      "hora": "15:00",
+      "equipos": [
+        "Girona",
+        "Alavés"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20240214173636-girona.webp",
+        "https://static.futbolenlatv.com/img/32/20210127191233-alaves-esports.webp"
+      ],
+      "canales": [
+        "Disney+ Premium"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium"
       ],
       "pasado": false
     },
@@ -31763,7 +31809,7 @@
       "pasado": false
     },
     {
-      "fuente": "Liverpool",
+      "fuente": "Liverpool, 1/4 de Final",
       "competicion": "EFL Carabao Cup 1/4 de Final",
       "competicion_logo": "https://static.futbolenlatv.com/img/32/20140605095816-Inglaterra.webp",
       "fecha": "2026-12-16",
@@ -31805,6 +31851,50 @@
       ],
       "canales_abuelo": [
         "ESPN 4"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Copa del Rey, 1/16 de Final",
+      "competicion": "Copa del Rey 1/16 de Final",
+      "competicion_logo": "https://static.futbolenlatv.com/img/32/20130727123206-espana.webp",
+      "fecha": "2026-12-16",
+      "hora": "17:00",
+      "equipos": [
+        "Arosa SC",
+        "At. Madrid"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20130731020447-arosa-sc.webp",
+        "https://static.futbolenlatv.com/img/32/20240712123854-at-madrid.webp"
+      ],
+      "canales": [
+        "ESPN 2"
+      ],
+      "canales_abuelo": [
+        "ESPN 2"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Copa del Rey",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-16",
+      "hora": "19:00",
+      "equipos": [
+        "Girona",
+        "Alavés"
+      ],
+      "logos": [
+        null,
+        null
+      ],
+      "canales": [
+        "Disney+ Premium"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium"
       ],
       "pasado": false
     },
@@ -32043,6 +32133,76 @@
       "pasado": false
     },
     {
+      "fuente": "Manchester City",
+      "competicion": "Premier League",
+      "competicion_logo": "https://static.futbolenlatv.com/img/32/20140605095816-Inglaterra.webp",
+      "fecha": "2026-12-19",
+      "hora": "12:00",
+      "equipos": [
+        "Manchester City",
+        "Hull City"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20160723124026-manchester-city.webp",
+        "https://static.futbolenlatv.com/img/32/20130410021935_hull-city.webp"
+      ],
+      "canales": [
+        "Disney+ Premium"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "La Liga",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-19",
+      "hora": "14:00",
+      "equipos": [
+        "Sevilla FC",
+        "Racing Santander"
+      ],
+      "logos": [
+        null,
+        null
+      ],
+      "canales": [
+        "DGO",
+        "Amazon Prime Video (Ver en vivo)",
+        "Paramount+",
+        "DAZN (Ver en directo)",
+        "DSports (610/1610)"
+      ],
+      "canales_abuelo": [
+        "DGO"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Manchester City",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-19",
+      "hora": "16:00",
+      "equipos": [
+        "Manchester City",
+        "Hull City"
+      ],
+      "logos": [
+        null,
+        null
+      ],
+      "canales": [
+        "Disney+ Premium"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium"
+      ],
+      "pasado": false
+    },
+    {
       "fuente": "Arsenal, Manchester United",
       "competicion": "Premier League",
       "competicion_logo": "https://static.futbolenlatv.com/img/32/20140605095816-Inglaterra.webp",
@@ -32125,6 +32285,8 @@
         "https://static.futbolenlatv.com/img/32/20130924050626-real-betis.webp"
       ],
       "canales": [
+        "Amazon Prime Video (Ver en vivo)",
+        "DAZN (Ver en directo)",
         "DGO",
         "DSports (610/1610)",
         "Paramount+"
@@ -32189,6 +32351,72 @@
       "equipos": [
         "Galatasaray",
         "Feyenoord"
+      ],
+      "logos": [
+        null,
+        null
+      ],
+      "canales": [
+        "Disney+ Premium"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "FC Barcelona",
+      "competicion": "Champions League Fase Liga",
+      "competicion_logo": "https://static.futbolenlatv.com/img/32/20171009063756-champions-league.webp",
+      "fecha": "2027-01-20",
+      "hora": "17:00",
+      "equipos": [
+        "Sporting CP",
+        "FC Barcelona"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20121220121058_sporting-clube-de-portugal.webp",
+        "https://static.futbolenlatv.com/img/32/20121218093448_barcelona.webp"
+      ],
+      "canales": [
+        "Disney+ Premium"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Real Betis",
+      "competicion": "Champions League Fase Liga",
+      "competicion_logo": "https://static.futbolenlatv.com/img/32/20171009063756-champions-league.webp",
+      "fecha": "2027-01-20",
+      "hora": "17:00",
+      "equipos": [
+        "Real Betis",
+        "Arsenal"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20130924050626-real-betis.webp",
+        "https://static.futbolenlatv.com/img/32/20121218091224_arsenal.webp"
+      ],
+      "canales": [
+        "Disney+ Premium"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "FC Barcelona",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2027-01-20",
+      "hora": "21:00",
+      "equipos": [
+        "Sporting CP",
+        "FC Barcelona"
       ],
       "logos": [
         null,
