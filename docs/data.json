@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16T20:47:22",
+  "generado": "2026-12-17T17:39:26",
   "partidos": [
     {
       "fuente": "Copa del Rey",
@@ -31762,7 +31762,7 @@
       "canales_abuelo": [
         "DGO"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Copa del Rey, 1/16 de Final",
@@ -31784,7 +31784,7 @@
       "canales_abuelo": [
         "Disney+ Premium"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "1/4 de Final",
@@ -31806,7 +31806,7 @@
       "canales_abuelo": [
         "ESPN 5"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Liverpool, 1/4 de Final",
@@ -31830,7 +31830,7 @@
         "Disney+ Premium",
         "ESPN"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Fase Liga",
@@ -31852,7 +31852,7 @@
       "canales_abuelo": [
         "ESPN 4"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Copa del Rey, 1/16 de Final",
@@ -31874,7 +31874,7 @@
       "canales_abuelo": [
         "ESPN 2"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Copa del Rey",
@@ -31896,7 +31896,7 @@
       "canales_abuelo": [
         "Disney+ Premium"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Liverpool",
@@ -31920,10 +31920,32 @@
         "Disney+ Premium",
         "ESPN"
       ],
+      "pasado": true
+    },
+    {
+      "fuente": "Copa del Rey",
+      "competicion": "Copa del Rey 1/16 de Final",
+      "competicion_logo": "https://static.futbolenlatv.com/img/32/20130727123206-espana.webp",
+      "fecha": "2026-12-17",
+      "hora": "15:00",
+      "equipos": [
+        "Cádiz CF",
+        "Sporting Gijón"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20121227104020_cadiz.webp",
+        "https://static.futbolenlatv.com/img/32/20121226111815_sporting-gijon.webp"
+      ],
+      "canales": [
+        "Disney+ Premium"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium"
+      ],
       "pasado": false
     },
     {
-      "fuente": "Real Madrid, Copa del Rey",
+      "fuente": "Real Madrid, Copa del Rey, 1/16 de Final",
       "competicion": "Copa del Rey 1/16 de Final",
       "competicion_logo": "https://static.futbolenlatv.com/img/32/20130727123206-espana.webp",
       "fecha": "2026-12-17",
@@ -31938,11 +31960,13 @@
       ],
       "canales": [
         "Disney+ Premium",
-        "ESPN"
+        "ESPN",
+        "ESPN 5"
       ],
       "canales_abuelo": [
         "Disney+ Premium",
-        "ESPN"
+        "ESPN",
+        "ESPN 5"
       ],
       "pasado": false
     },
@@ -31969,6 +31993,50 @@
       "pasado": false
     },
     {
+      "fuente": "1/4 de Final",
+      "competicion": "1/4 de Final",
+      "competicion_logo": null,
+      "fecha": "2026-12-17",
+      "hora": "17:00",
+      "equipos": [
+        "Fleetwood Town",
+        "Everton"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20140122111641-fleetwood-town.webp",
+        "https://static.futbolenlatv.com/img/32/20150304024926-everton.webp"
+      ],
+      "canales": [
+        "ESPN 4"
+      ],
+      "canales_abuelo": [
+        "ESPN 4"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Copa del Rey",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-17",
+      "hora": "19:00",
+      "equipos": [
+        "Cádiz CF",
+        "Sporting Gijón"
+      ],
+      "logos": [
+        null,
+        null
+      ],
+      "canales": [
+        "Disney+ Premium"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium"
+      ],
+      "pasado": false
+    },
+    {
       "fuente": "Real Madrid",
       "competicion": null,
       "competicion_logo": null,
@@ -31984,10 +32052,34 @@
       ],
       "canales": [
         "Disney+ Premium",
-        "ESPN"
+        "ESPN",
+        "ESPN 5"
       ],
       "canales_abuelo": [
         "Disney+ Premium",
+        "ESPN",
+        "ESPN 5"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Otros partidos",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-18",
+      "hora": "14:30",
+      "equipos": [
+        "Frosinone",
+        "Lazio"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20131126051712-frosinone.webp",
+        "https://static.futbolenlatv.com/img/32/20121219035121_lazio.webp"
+      ],
+      "canales": [
+        "ESPN"
+      ],
+      "canales_abuelo": [
         "ESPN"
       ],
       "pasado": false
@@ -32099,10 +32191,12 @@
         "https://static.futbolenlatv.com/img/32/20121218100604_newcastle-united.webp"
       ],
       "canales": [
-        "Disney+ Premium"
+        "Disney+ Premium",
+        "ESPN"
       ],
       "canales_abuelo": [
-        "Disney+ Premium"
+        "Disney+ Premium",
+        "ESPN"
       ],
       "pasado": false
     },
@@ -32133,6 +32227,28 @@
       "pasado": false
     },
     {
+      "fuente": "Otros partidos",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-19",
+      "hora": "11:00",
+      "equipos": [
+        "Sassuolo",
+        "Parma"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20130412053356_sassuolo.webp",
+        "https://static.futbolenlatv.com/img/32/20121219035146_parma.webp"
+      ],
+      "canales": [
+        "ESPN 2"
+      ],
+      "canales_abuelo": [
+        "ESPN 2"
+      ],
+      "pasado": false
+    },
+    {
       "fuente": "Manchester City",
       "competicion": "Premier League",
       "competicion_logo": "https://static.futbolenlatv.com/img/32/20140605095816-Inglaterra.webp",
@@ -32147,10 +32263,60 @@
         "https://static.futbolenlatv.com/img/32/20130410021935_hull-city.webp"
       ],
       "canales": [
-        "Disney+ Premium"
+        "Disney+ Premium",
+        "ESPN"
       ],
       "canales_abuelo": [
-        "Disney+ Premium"
+        "Disney+ Premium",
+        "ESPN"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "La Liga",
+      "competicion": "La Liga EA Sports",
+      "competicion_logo": "https://static.futbolenlatv.com/img/32/20130727123206-espana.webp",
+      "fecha": "2026-12-19",
+      "hora": "12:15",
+      "equipos": [
+        "Valencia CF",
+        "Espanyol"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20151004120005-valencia.webp",
+        "https://static.futbolenlatv.com/img/32/20121218093321_espanol.webp"
+      ],
+      "canales": [
+        "Disney+ Premium",
+        "ESPN 3"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium",
+        "ESPN 3"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Premier League",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-19",
+      "hora": "13:30",
+      "equipos": [
+        "Brentford",
+        "Newcastle"
+      ],
+      "logos": [
+        null,
+        null
+      ],
+      "canales": [
+        "Disney+ Premium",
+        "ESPN"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium",
+        "ESPN"
       ],
       "pasado": false
     },
@@ -32181,6 +32347,30 @@
       "pasado": false
     },
     {
+      "fuente": "Liverpool",
+      "competicion": "Premier League",
+      "competicion_logo": "https://static.futbolenlatv.com/img/32/20140605095816-Inglaterra.webp",
+      "fecha": "2026-12-19",
+      "hora": "14:30",
+      "equipos": [
+        "Liverpool",
+        "Tottenham"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20240923180620-liverpool.webp",
+        "https://static.futbolenlatv.com/img/32/20200413194326-tottenham.webp"
+      ],
+      "canales": [
+        "Disney+ Premium",
+        "ESPN"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium",
+        "ESPN"
+      ],
+      "pasado": false
+    },
+    {
       "fuente": "Manchester City",
       "competicion": null,
       "competicion_logo": null,
@@ -32195,10 +32385,128 @@
         null
       ],
       "canales": [
+        "Disney+ Premium",
+        "ESPN"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium",
+        "ESPN"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "FC Barcelona, La Liga",
+      "competicion": "La Liga EA Sports",
+      "competicion_logo": "https://static.futbolenlatv.com/img/32/20130727123206-espana.webp",
+      "fecha": "2026-12-19",
+      "hora": "17:00",
+      "equipos": [
+        "FC Barcelona",
+        "Real Sociedad"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20121218093448_barcelona.webp",
+        "https://static.futbolenlatv.com/img/32/20121218093019_real-sociedad.webp"
+      ],
+      "canales": [
+        "Disney+ Premium",
+        "ESPN"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium",
+        "ESPN"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Liverpool",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-19",
+      "hora": "18:30",
+      "equipos": [
+        "Liverpool",
+        "Tottenham"
+      ],
+      "logos": [
+        null,
+        null
+      ],
+      "canales": [
+        "Disney+ Premium",
+        "ESPN"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium",
+        "ESPN"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "FC Barcelona",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-19",
+      "hora": "21:00",
+      "equipos": [
+        "FC Barcelona",
+        "Real Sociedad"
+      ],
+      "logos": [
+        null,
+        null
+      ],
+      "canales": [
+        "ESPN",
         "Disney+ Premium"
       ],
       "canales_abuelo": [
+        "ESPN",
         "Disney+ Premium"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "La Liga",
+      "competicion": "La Liga EA Sports",
+      "competicion_logo": "https://static.futbolenlatv.com/img/32/20130727123206-espana.webp",
+      "fecha": "2026-12-20",
+      "hora": "10:00",
+      "equipos": [
+        "Rayo Vallecano",
+        "Málaga"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20121226112150_rayo-vallecano_(1).webp",
+        "https://static.futbolenlatv.com/img/32/20130729013601-malaga.webp"
+      ],
+      "canales": [
+        "ESPN 2"
+      ],
+      "canales_abuelo": [
+        "ESPN 2"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Otros partidos",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2026-12-20",
+      "hora": "13:00",
+      "equipos": [
+        "Besiktas",
+        "Rizespor"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20130815104433-besiktas.webp",
+        "https://static.futbolenlatv.com/img/32/20140705094407-rizespor.webp"
+      ],
+      "canales": [
+        "ESPN 7"
+      ],
+      "canales_abuelo": [
+        "ESPN 7"
       ],
       "pasado": false
     },
@@ -32217,10 +32525,12 @@
         "https://static.futbolenlatv.com/img/32/20121218101319_manchester-united.webp"
       ],
       "canales": [
-        "Disney+ Premium"
+        "Disney+ Premium",
+        "ESPN"
       ],
       "canales_abuelo": [
-        "Disney+ Premium"
+        "Disney+ Premium",
+        "ESPN"
       ],
       "pasado": false
     },
@@ -32263,10 +32573,12 @@
         null
       ],
       "canales": [
-        "Disney+ Premium"
+        "Disney+ Premium",
+        "ESPN"
       ],
       "canales_abuelo": [
-        "Disney+ Premium"
+        "Disney+ Premium",
+        "ESPN"
       ],
       "pasado": false
     },
@@ -32311,11 +32623,11 @@
         null
       ],
       "canales": [
-        "DGO",
         "Amazon Prime Video (Ver en vivo)",
-        "Paramount+",
         "DAZN (Ver en directo)",
-        "DSports (610/1610)"
+        "DGO",
+        "DSports (610/1610)",
+        "Paramount+"
       ],
       "canales_abuelo": [
         "DGO"
