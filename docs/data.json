@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-21T20:48:12",
+  "generado": "2026-12-22T18:45:52",
   "partidos": [
     {
       "fuente": "Copa del Rey",
@@ -32949,7 +32949,7 @@
         "Disney+ Premium",
         "ESPN 5"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Otros partidos",
@@ -32973,7 +32973,7 @@
       "canales_abuelo": [
         "DGO"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Real Betis, La Liga, Otros partidos",
@@ -32999,7 +32999,7 @@
       "canales_abuelo": [
         "DGO"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Premier League, Otros partidos",
@@ -33023,7 +33023,7 @@
         "Disney+ Premium",
         "ESPN"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Real Betis, La Liga",
@@ -33049,7 +33049,7 @@
       "canales_abuelo": [
         "DGO"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
       "fuente": "Premier League",
@@ -33073,10 +33073,10 @@
         "Disney+ Premium",
         "ESPN"
       ],
-      "pasado": false
+      "pasado": true
     },
     {
-      "fuente": "Inter de Milan",
+      "fuente": "Inter de Milan, Otros partidos",
       "competicion": "Supercoppa Italia",
       "competicion_logo": "https://static.futbolenlatv.com/img/32/20130727123437-Italia.webp",
       "fecha": "2026-12-22",
@@ -33124,6 +33124,28 @@
       ],
       "canales_abuelo": [
         "DGO"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Premier League, Otros partidos",
+      "competicion": "Premier League",
+      "competicion_logo": "https://static.futbolenlatv.com/img/32/20140605095816-Inglaterra.webp",
+      "fecha": "2026-12-26",
+      "hora": "09:30",
+      "equipos": [
+        "Aston Villa",
+        "Leeds Utd"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20240923180723-aston-villa.webp",
+        "https://static.futbolenlatv.com/img/32/20130207050812_leeds-united.webp"
+      ],
+      "canales": [
+        "Disney+ Premium"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium"
       ],
       "pasado": false
     },
@@ -33351,6 +33373,50 @@
       "fuente": "Copa del Rey",
       "competicion": "Copa del Rey 1/8 de final",
       "competicion_logo": "https://static.futbolenlatv.com/img/32/20130727123206-espana.webp",
+      "fecha": "2027-01-05",
+      "hora": "17:00",
+      "equipos": [
+        "Rayo Majadahonda",
+        "At. Madrid"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20131217083013-rayo-majadahonda.webp",
+        "https://static.futbolenlatv.com/img/32/20240712123854-at-madrid.webp"
+      ],
+      "canales": [
+        "Disney+ Premium"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Copa del Rey",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2027-01-05",
+      "hora": "21:00",
+      "equipos": [
+        "Rayo Majadahonda",
+        "At. Madrid"
+      ],
+      "logos": [
+        null,
+        null
+      ],
+      "canales": [
+        "Disney+ Premium"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Copa del Rey",
+      "competicion": "Copa del Rey 1/8 de final",
+      "competicion_logo": "https://static.futbolenlatv.com/img/32/20130727123206-espana.webp",
       "fecha": "2027-01-06",
       "hora": "17:00",
       "equipos": [
@@ -33484,6 +33550,28 @@
       "competicion": "Copa del Rey 1/8 de final",
       "competicion_logo": "https://static.futbolenlatv.com/img/32/20130727123206-espana.webp",
       "fecha": "2027-01-07",
+      "hora": "15:00",
+      "equipos": [
+        "CD Castellón",
+        "Real Betis"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20130321012805_castellon.webp",
+        "https://static.futbolenlatv.com/img/32/20130924050626-real-betis.webp"
+      ],
+      "canales": [
+        "Disney+ Premium"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Real Betis",
+      "competicion": "Copa del Rey 1/8 de final",
+      "competicion_logo": "https://static.futbolenlatv.com/img/32/20130727123206-espana.webp",
+      "fecha": "2027-01-07",
       "hora": "17:00",
       "equipos": [
         "CD Castellón",
@@ -33492,6 +33580,72 @@
       "logos": [
         "https://static.futbolenlatv.com/img/32/20130321012805_castellon.webp",
         "https://static.futbolenlatv.com/img/32/20130924050626-real-betis.webp"
+      ],
+      "canales": [
+        "Disney+ Premium"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "FC Barcelona",
+      "competicion": "Copa del Rey 1/8 de final",
+      "competicion_logo": "https://static.futbolenlatv.com/img/32/20130727123206-espana.webp",
+      "fecha": "2027-01-07",
+      "hora": "17:00",
+      "equipos": [
+        "Sporting Gijón",
+        "FC Barcelona"
+      ],
+      "logos": [
+        "https://static.futbolenlatv.com/img/32/20121226111815_sporting-gijon.webp",
+        "https://static.futbolenlatv.com/img/32/20121218093448_barcelona.webp"
+      ],
+      "canales": [
+        "Disney+ Premium"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "Real Betis",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2027-01-07",
+      "hora": "19:00",
+      "equipos": [
+        "CD Castellón",
+        "Real Betis"
+      ],
+      "logos": [
+        null,
+        null
+      ],
+      "canales": [
+        "Disney+ Premium"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "FC Barcelona",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2027-01-07",
+      "hora": "21:00",
+      "equipos": [
+        "Sporting Gijón",
+        "FC Barcelona"
+      ],
+      "logos": [
+        null,
+        null
       ],
       "canales": [
         "Disney+ Premium"
