@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-25T18:19:46",
+  "generado": "2026-12-26T17:19:24",
   "partidos": [
     {
       "fuente": "Copa del Rey",
@@ -33188,10 +33188,12 @@
         null
       ],
       "canales": [
-        "Disney+ Premium"
+        "Disney+ Premium",
+        "ESPN"
       ],
       "canales_abuelo": [
-        "Disney+ Premium"
+        "Disney+ Premium",
+        "ESPN"
       ],
       "pasado": false
     },
