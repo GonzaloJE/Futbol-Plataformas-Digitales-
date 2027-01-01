@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-31T19:31:22",
+  "generado": "2027-01-01T19:27:43",
   "partidos": [
     {
       "fuente": "Copa del Rey",
@@ -33814,6 +33814,30 @@
       "pasado": false
     },
     {
+      "fuente": "Premier League",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2027-01-01",
+      "hora": "21:00",
+      "equipos": [
+        "Leeds Utd",
+        "Everton"
+      ],
+      "logos": [
+        null,
+        null
+      ],
+      "canales": [
+        "Disney+ Premium",
+        "ESPN"
+      ],
+      "canales_abuelo": [
+        "Disney+ Premium",
+        "ESPN"
+      ],
+      "pasado": false
+    },
+    {
       "fuente": "Otros partidos",
       "competicion": null,
       "competicion_logo": null,
@@ -33974,6 +33998,32 @@
       "canales_abuelo": [
         "Disney+ Premium",
         "ESPN"
+      ],
+      "pasado": false
+    },
+    {
+      "fuente": "La Liga",
+      "competicion": null,
+      "competicion_logo": null,
+      "fecha": "2027-01-02",
+      "hora": "14:00",
+      "equipos": [
+        "Rayo Vallecano",
+        "At. Madrid"
+      ],
+      "logos": [
+        null,
+        null
+      ],
+      "canales": [
+        "DGO",
+        "Amazon Prime Video (Ver en vivo)",
+        "Paramount+",
+        "DAZN (Ver en directo)",
+        "DSports (610/1610)"
+      ],
+      "canales_abuelo": [
+        "DGO"
       ],
       "pasado": false
     },
